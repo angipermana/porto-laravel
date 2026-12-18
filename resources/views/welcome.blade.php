@@ -41,34 +41,73 @@
         body { font-family: 'Outfit', sans-serif; overflow-x: hidden; }
         [x-cloak] { display: none !important; }
 
-        /* ===================== LIGHT THEME ===================== */
+        /* ===================== LIGHT THEME (2-Color: White & Deep Navy Blue) ===================== */
         html.light { color-scheme: light; }
         html.light body {
-            background-color: #F1F5F9 !important;
+            background-color: #FFFFFF !important;
             color: #0F172A !important;
         }
         /* Backgrounds */
-        html.light .bg-slate-950  { background-color: #F1F5F9 !important; }
+        html.light .bg-slate-950  { background-color: #F8FAFC !important; }
         html.light .bg-slate-900  { background-color: #FFFFFF !important; }
-        html.light .bg-slate-800  { background-color: #F8FAFC !important; }
+        html.light .bg-slate-800  { background-color: #F1F5F9 !important; }
         html.light .bg-slate-700  { background-color: #E2E8F0 !important; }
         /* Backgrounds with opacity */
-        html.light .bg-slate-950\/80 { background-color: rgba(241,245,249,0.92) !important; }
-        html.light .bg-slate-950\/30 { background-color: rgba(241,245,249,0.3) !important; }
-        html.light .bg-slate-900\/80 { background-color: rgba(255,255,255,0.85) !important; }
-        html.light .bg-slate-900\/50 { background-color: rgba(255,255,255,0.5) !important; }
+        html.light .bg-slate-950\/80 { background-color: rgba(255,255,255,0.92) !important; }
+        html.light .bg-slate-950\/30 { background-color: rgba(248,250,252,0.5) !important; }
+        html.light .bg-slate-900\/80 { background-color: rgba(255,255,255,0.9) !important; }
+        html.light .bg-slate-900\/50 { background-color: rgba(248,250,252,0.8) !important; }
         html.light .bg-slate-900\/95 { background-color: rgba(255,255,255,0.97) !important; }
-        html.light .bg-slate-800\/50 { background-color: rgba(248,250,252,0.7) !important; }
-        html.light .bg-slate-800\/30 { background-color: rgba(248,250,252,0.4) !important; }
-        /* Text */
+        html.light .bg-slate-800\/50 { background-color: rgba(241,245,249,0.7) !important; }
+        html.light .bg-slate-800\/30 { background-color: rgba(241,245,249,0.4) !important; }
+        /* Text (Black/Dark Slate) */
         html.light .text-white      { color: #0F172A !important; }
-        html.light .text-slate-200  { color: #1E293B !important; }
-        html.light .text-slate-300  { color: #334155 !important; }
-        html.light .text-slate-400  { color: #64748B !important; }
-        html.light .text-slate-500  { color: #94A3B8 !important; }
-        html.light .text-slate-600  { color: #CBD5E1 !important; }
-        html.light .text-indigo-400 { color: #6D28D9 !important; }
-        html.light .text-indigo-300 { color: #7C3AED !important; }
+        html.light .text-slate-200  { color: #0F172A !important; }
+        html.light .text-slate-300  { color: #1E293B !important; }
+        html.light .text-slate-400  { color: #334155 !important; }
+        html.light .text-slate-500  { color: #475569 !important; }
+        html.light .text-slate-600  { color: #64748B !important; }
+        /* Unify all accent text colors to Deep Navy Blue (#1E3A8A) */
+        html.light .text-indigo-400,
+        html.light .text-indigo-300,
+        html.light .text-indigo-500,
+        html.light .text-cyan-400,
+        html.light .text-cyan-500,
+        html.light .text-emerald-400,
+        html.light .text-emerald-500,
+        html.light .text-purple-400,
+        html.light .text-purple-500,
+        html.light .text-blue-400,
+        html.light .text-amber-400,
+        html.light .text-rose-400,
+        html.light .text-red-400,
+        html.light .text-pink-400 {
+            color: #1E3A8A !important;
+        }
+        /* Unify icon/badge backgrounds to soft Deep Navy Blue tint */
+        html.light .bg-indigo-500\/10,
+        html.light .bg-cyan-500\/10,
+        html.light .bg-emerald-500\/10,
+        html.light .bg-purple-500\/10,
+        html.light .bg-blue-500\/10,
+        html.light .bg-red-500\/10,
+        html.light .bg-amber-500\/10,
+        html.light .bg-pink-500\/10 {
+            background-color: rgba(30, 58, 138, 0.08) !important;
+        }
+        /* Primary buttons & Deep Navy Blue gradient accents with white text */
+        html.light .bg-indigo-600,
+        html.light .bg-blue-600 {
+            background: linear-gradient(135deg, #1E3A8A, #172554) !important;
+            color: #FFFFFF !important;
+        }
+        html.light .bg-indigo-600 span,
+        html.light .bg-blue-600 span {
+            color: #FFFFFF !important;
+        }
+        html.light .bg-gradient-to-r.from-indigo-400.to-cyan-400 {
+            background-image: linear-gradient(to right, #1E3A8A, #2563EB) !important;
+        }
         /* Borders */
         html.light .border-slate-900 { border-color: #E2E8F0 !important; }
         html.light .border-slate-800 { border-color: #E2E8F0 !important; }
@@ -76,22 +115,34 @@
         html.light .border-slate-700\/50 { border-color: rgba(203,213,225,0.5) !important; }
         /* Navbar */
         html.light nav {
-            background-color: rgba(241,245,249,0.92) !important;
+            background-color: rgba(255,255,255,0.92) !important;
             border-color: #E2E8F0 !important;
         }
         /* Lang toggle bg */
         html.light .bg-slate-900.border.border-slate-700.rounded-full {
-            background-color: #F1F5F9 !important;
+            background-color: #F8FAFC !important;
             border-color: #CBD5E1 !important;
         }
         /* Hero gradient */
         html.light header .absolute.inset-0 {
-            background: radial-gradient(ellipse at top right, rgba(139,92,246,0.12), #F1F5F9, #F1F5F9) !important;
+            background: radial-gradient(ellipse at top right, rgba(30,58,138,0.08), #FFFFFF, #FFFFFF) !important;
+        }
+        /* Portfolio card header icons - keep white on dark header */
+        html.light #portfolio .h-44 svg {
+            color: #FFFFFF !important;
+        }
+        /* Portfolio metric summary box - uniform deep navy gradient with white text */
+        html.light #portfolio a .px-6.pb-6 > div.rounded-xl {
+            background: linear-gradient(135deg, #1E3A8A, #172554) !important;
+            border-color: #1E3A8A !important;
+        }
+        html.light #portfolio a .px-6.pb-6 > div.rounded-xl span {
+            color: #FFFFFF !important;
         }
         /* Cards - add soft shadow in light mode */
         html.light .rounded-2xl,
         html.light .rounded-xl {
-            box-shadow: 0 1px 8px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+            box-shadow: 0 1px 8px rgba(15,23,42,0.06), 0 1px 2px rgba(15,23,42,0.04);
         }
         /* Chatbot input area */
         html.light input[type="text"] {
@@ -244,8 +295,8 @@
                 </h1>
                 
                 <p class="text-lg lg:text-xl text-slate-400 mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-                    <span x-show="lang === 'en'">I help businesses grow through precise <strong class="text-slate-200">Google Ads</strong> strategies, robust <strong class="text-slate-200">WordPress</strong> development, and <strong class="text-slate-200">Web Analytics</strong> to maximize every click into conversion.</span>
-                    <span x-show="lang === 'id'" x-cloak>Saya membantu perusahaan tumbuh melalui strategi <strong class="text-slate-200">Google Ads</strong> yang presisi, pengembangan <strong class="text-slate-200">WordPress</strong> yang solid, dan analisis <strong class="text-slate-200">Web Analytics</strong> untuk mengubah setiap klik menjadi konversi.</span>
+                    <span x-show="lang === 'en'">I help businesses grow through precise <strong class="text-slate-200">Google Ads</strong> &amp; <strong class="text-slate-200">Meta Ads</strong> strategies, <strong class="text-slate-200">WordPress</strong> &amp; <strong class="text-slate-200">Astro</strong> website development and optimization, and <strong class="text-slate-200">Web Analytics</strong> to maximize every click into conversion.</span>
+                    <span x-show="lang === 'id'" x-cloak>Saya membantu perusahaan tumbuh melalui strategi <strong class="text-slate-200">Google Ads</strong> &amp; <strong class="text-slate-200">Meta Ads</strong> yang presisi, pembuatan dan optimasi website <strong class="text-slate-200">WordPress</strong> &amp; <strong class="text-slate-200">Astro</strong>, serta analisis <strong class="text-slate-200">Web Analytics</strong> untuk mengubah setiap klik menjadi konversi.</span>
                 </p>
                 <div class="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
                     <a href="#services" class="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-500 text-white px-8 py-4 rounded-full font-semibold transition shadow-lg shadow-indigo-500/30 text-center">
@@ -265,31 +316,27 @@
                 </div>
             </div>
             
-            <!-- Hero Graphic/Dashboard Mockup -->
-            <div class="lg:w-1/2 w-full mt-12 lg:mt-0 relative perspective-1000" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="200">
-                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-2xl transform rotate-1 hover:rotate-0 transition duration-500">
-                    <div class="flex gap-2 mb-4">
-                        <div class="w-3 h-3 rounded-full bg-red-500"></div>
-                        <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
-                        <div class="w-3 h-3 rounded-full bg-green-500"></div>
-                    </div>
-                    <div class="space-y-4">
-                        <div class="h-8 bg-slate-800 rounded w-1/3"></div>
-                        <div class="flex gap-4">
-                            <div class="h-24 bg-indigo-900/50 border border-indigo-500/30 rounded flex-1 flex flex-col justify-center px-4 hover:bg-indigo-900/70 transition">
-                                <span class="text-indigo-400 text-xs font-semibold mb-1">ROAS</span>
-                                <span class="text-2xl font-bold text-white">+342%</span>
+            <!-- Hero Profile Photo & Metrics -->
+            <div class="lg:w-1/2 w-full mt-12 lg:mt-0 relative flex justify-center" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="200">
+                <div class="relative w-full max-w-md">
+                    <div class="bg-slate-900 border border-slate-800 rounded-3xl p-3 shadow-2xl overflow-hidden">
+                        <div class="rounded-2xl overflow-hidden bg-white">
+                            <img src="{{ asset('images/angi-profile.png') }}" alt="Angi Permana - Digital Marketing & Web Developer" class="w-full h-auto object-cover object-top">
+                        </div>
+                        <div class="grid grid-cols-2 gap-3 mt-3">
+                            <div class="bg-indigo-900/50 border border-indigo-500/30 rounded-xl p-3.5 flex flex-col justify-center">
+                                <span class="text-indigo-400 text-xs font-semibold mb-0.5">ROAS</span>
+                                <span class="text-xl font-bold text-white">+342%</span>
                             </div>
-                            <div class="h-24 bg-cyan-900/50 border border-cyan-500/30 rounded flex-1 flex flex-col justify-center px-4 hover:bg-cyan-900/70 transition">
-                                <span class="text-cyan-400 text-xs font-semibold mb-1">Conversion Rate</span>
-                                <span class="text-2xl font-bold text-white">4.8%</span>
+                            <div class="bg-cyan-900/50 border border-cyan-500/30 rounded-xl p-3.5 flex flex-col justify-center">
+                                <span class="text-cyan-400 text-xs font-semibold mb-0.5">Conversion Rate</span>
+                                <span class="text-xl font-bold text-white">4.8%</span>
                             </div>
                         </div>
-                        <div class="h-32 bg-slate-800 rounded w-full"></div>
                     </div>
+                    <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-indigo-500 rounded-full mix-blend-multiply filter blur-3xl opacity-40 animate-blob -z-10"></div>
+                    <div class="absolute -top-6 -left-6 w-32 h-32 bg-cyan-500 rounded-full mix-blend-multiply filter blur-3xl opacity-40 animate-blob animation-delay-2000 -z-10"></div>
                 </div>
-                <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-indigo-500 rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-blob"></div>
-                <div class="absolute -top-6 -left-6 w-32 h-32 bg-cyan-500 rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-blob animation-delay-2000"></div>
             </div>
         </div>
     </header>
@@ -308,57 +355,101 @@
                 </p>
             </div>
 
-            <div class="grid md:grid-cols-3 gap-8">
-                <!-- Card 1 -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1: Google Ads & Meta Ads -->
                 <div data-aos="fade-up" data-aos-delay="100" class="bg-slate-900 border border-slate-800 p-8 rounded-2xl hover:border-indigo-500/50 hover:shadow-lg hover:shadow-indigo-500/10 transition duration-300 group cursor-default">
                     <div class="w-14 h-14 bg-indigo-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-indigo-500/20 transition">
                         <svg class="w-7 h-7 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Google Ads Management</h3>
-                    <p class="text-slate-400 text-base leading-relaxed mb-4">
-                        <span x-show="lang === 'en'">Managing advertising campaigns (Search, Display, Video) with efficient budgeting. Focus on decreasing CPA and increasing ROAS.</span>
-                        <span x-show="lang === 'id'" x-cloak>Mengelola kampanye periklanan (Search, Display, Video) dengan budget efisien. Fokus pada penurunan CPA dan peningkatan ROAS.</span>
+                    <h3 class="text-xl font-bold text-white mb-3">Google Ads &amp; Meta Ads</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        <span x-show="lang === 'en'">Managing Google Ads (Search, Display, Video) and Meta Ads funnels with efficient budgeting. Focused on lowering CPA and maximizing ROAS.</span>
+                        <span x-show="lang === 'id'" x-cloak>Mengelola kampanye Google Ads (Search, Display, Video) dan Meta Ads dengan budget efisien. Fokus pada penurunan CPA dan peningkatan ROAS.</span>
                     </p>
-                    <ul class="text-base text-slate-500 space-y-2">
-                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Keyword Research & Bidding</li>
-                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> A/B Testing Ad Copy</li>
-                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Campaign Optimization</li>
+                    <ul class="text-sm text-slate-500 space-y-2">
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 shrink-0 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Keyword &amp; Audience Research</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 shrink-0 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> A/B Testing Creative &amp; Copy</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 shrink-0 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Funnel &amp; ROAS Optimization</li>
                     </ul>
                 </div>
 
-                <!-- Card 2 -->
+                <!-- Card 2: Web Developer (WordPress & Astro) -->
                 <div data-aos="fade-up" data-aos-delay="200" class="bg-slate-900 border border-slate-800 p-8 rounded-2xl hover:border-cyan-500/50 hover:shadow-lg hover:shadow-cyan-500/10 transition duration-300 group cursor-default">
                     <div class="w-14 h-14 bg-cyan-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-cyan-500/20 transition">
                         <svg class="w-7 h-7 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-3">WordPress Developer</h3>
+                    <h3 class="text-xl font-bold text-white mb-3">Web Developer (WordPress &amp; Astro)</h3>
                     <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                        <span x-show="lang === 'en'">Building fast, secure, and responsive landing pages. Experienced in Pagespeed optimization and custom themes/plugins.</span>
-                        <span x-show="lang === 'id'" x-cloak>Pembuatan landing page yang cepat, aman, dan responsif. Berpengalaman dalam optimasi kecepatan dan custom theme/plugin.</span>
+                        <span x-show="lang === 'en'">Building and optimizing fast, secure, and conversion-ready websites using WordPress and Astro with top Core Web Vitals scores.</span>
+                        <span x-show="lang === 'id'" x-cloak>Pembuatan dan optimasi website yang cepat, aman, dan siap konversi menggunakan WordPress maupun Astro dengan skor Core Web Vitals tinggi.</span>
                     </p>
                     <ul class="text-sm text-slate-500 space-y-2">
-                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Custom Theme & Plugin</li>
-                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Pagespeed Optimization</li>
-                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Maintenance & Security</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 shrink-0 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> WordPress Custom &amp; Security</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 shrink-0 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Ultra-Fast Astro Websites</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 shrink-0 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Pagespeed &amp; Core Web Vitals</li>
                     </ul>
                 </div>
 
-                <!-- Card 3 -->
-                <div data-aos="fade-up" data-aos-delay="300" class="bg-slate-900 border border-slate-800 p-8 rounded-2xl hover:border-purple-500/50 hover:shadow-lg hover:shadow-purple-500/10 transition duration-300 group cursor-default">
+                <!-- Card 3: SEO -->
+                <div data-aos="fade-up" data-aos-delay="300" class="bg-slate-900 border border-slate-800 p-8 rounded-2xl hover:border-emerald-500/50 hover:shadow-lg hover:shadow-emerald-500/10 transition duration-300 group cursor-default">
+                    <div class="w-14 h-14 bg-emerald-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-emerald-500/20 transition">
+                        <svg class="w-7 h-7 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">SEO (Technical &amp; Local)</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        <span x-show="lang === 'en'">Driving sustainable organic traffic through technical SEO audits, on-page structure, schema markup, and Google Business Profile optimization.</span>
+                        <span x-show="lang === 'id'" x-cloak>Meningkatkan trafik organik berkelanjutan melalui audit technical SEO, struktur on-page, schema markup, dan optimasi Google Business Profile.</span>
+                    </p>
+                    <ul class="text-sm text-slate-500 space-y-2">
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 shrink-0 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Technical SEO &amp; Schema</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 shrink-0 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> On-Page &amp; Content Strategy</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 shrink-0 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Local SEO &amp; Maps Ranking</li>
+                    </ul>
+                </div>
+
+                <!-- Card 4: Setup Tracking & Analytics -->
+                <div data-aos="fade-up" data-aos-delay="400" class="bg-slate-900 border border-slate-800 p-8 rounded-2xl hover:border-purple-500/50 hover:shadow-lg hover:shadow-purple-500/10 transition duration-300 group cursor-default">
                     <div class="w-14 h-14 bg-purple-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-purple-500/20 transition">
                         <svg class="w-7 h-7 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Web Analytics</h3>
+                    <h3 class="text-xl font-bold text-white mb-3">Setup Tracking &amp; Analytics</h3>
                     <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                        <span x-show="lang === 'en'">Accurate tracking setup with GTM and GA4. Analyzing visitor behavior to find bottlenecks and improve Conversion Rate.</span>
-                        <span x-show="lang === 'id'" x-cloak>Setup tracking yang akurat dengan GTM dan GA4. Membaca data perilaku pengunjung untuk menemukan bottleneck dan meningkatkan Conversion Rate.</span>
+                        <span x-show="lang === 'en'">Accurate server-side and client-side tracking setup to capture clean conversion data, improve EMQ, and uncover user behavior bottlenecks.</span>
+                        <span x-show="lang === 'id'" x-cloak>Setup tracking akurat berbasis server-side dan client-side untuk data konversi yang bersih, optimasi EMQ, dan analisis perilaku pengunjung.</span>
                     </p>
                     <ul class="text-sm text-slate-500 space-y-2">
-                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Google Analytics 4 (GA4)</li>
-                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Google Tag Manager (GTM)</li>
-                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Conversion Rate Optimization</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 shrink-0 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> sGTM &amp; Meta CAPI</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 shrink-0 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> GA4 &amp; Google Search Console</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 shrink-0 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Microsoft Clarity Heatmaps</li>
                     </ul>
                 </div>
+            </div>
+
+            <!-- Verified Credentials -->
+            <div class="mt-12 pt-10 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-center gap-4" data-aos="fade-up">
+                <a href="https://www.google.com/partners/agency?id=8049331930" target="_blank" rel="noopener noreferrer"
+                   class="w-full sm:w-auto flex items-center gap-4 bg-slate-900 hover:bg-slate-800/80 border border-slate-800 hover:border-blue-500/50 px-6 py-4 rounded-2xl transition group">
+                    <div class="w-11 h-11 rounded-xl bg-blue-500/10 flex items-center justify-center shrink-0">
+                        <svg class="w-6 h-6 text-blue-400" viewBox="0 0 24 24" fill="currentColor"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z"/></svg>
+                    </div>
+                    <div class="text-left">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-blue-400 block">Verified Agency</span>
+                        <span class="text-sm font-bold text-white group-hover:text-blue-300 transition">Google Partner</span>
+                    </div>
+                    <svg class="w-4 h-4 text-slate-500 group-hover:text-blue-400 ml-2 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                </a>
+
+                <a href="https://skillshop.credential.net/99eb50bb-f061-455b-ab36-7822890b3356#acc.MvV9ZPqy" target="_blank" rel="noopener noreferrer"
+                   class="w-full sm:w-auto flex items-center gap-4 bg-slate-900 hover:bg-slate-800/80 border border-slate-800 hover:border-emerald-500/50 px-6 py-4 rounded-2xl transition group">
+                    <div class="w-11 h-11 rounded-xl bg-emerald-500/10 flex items-center justify-center shrink-0">
+                        <svg class="w-6 h-6 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <div class="text-left">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400 block">Google Skillshop</span>
+                        <span class="text-sm font-bold text-white group-hover:text-emerald-300 transition">Google Ads Certified</span>
+                    </div>
+                    <svg class="w-4 h-4 text-slate-500 group-hover:text-emerald-400 ml-2 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                </a>
             </div>
         </div>
     </section>

@@ -295,6 +295,23 @@
                 </div>
             </div>
 
+            <!-- Silo Architecture Diagram -->
+            <div class="bg-slate-900 border border-slate-800 p-8 sm:p-10 rounded-3xl mb-12" data-aos="fade-up" data-aos-delay="190">
+                <div class="mb-8">
+                    <h3 class="text-xl font-bold text-white mb-3">
+                        <span x-show="lang === 'en'">SEO Silo Architecture Diagram</span>
+                        <span x-show="lang === 'id'" x-cloak>Diagram Arsitektur Silo SEO</span>
+                    </h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        <span x-show="lang === 'en'">Visualizing how topic clusters isolate internal links to pass maximum PageRank to each Silo Money Page without keyword cannibalization.</span>
+                        <span x-show="lang === 'id'" x-cloak>Visualisasi struktur klaster topik yang mengisolasi internal link agar aliran PageRank terpusat ke masing-masing Silo Page tanpa kanibalisasi kata kunci.</span>
+                    </p>
+                </div>
+                <div class="overflow-hidden rounded-2xl border border-slate-800 bg-white p-3">
+                    <img src="{{ asset('images/silo-structure-diagram.jpg') }}" alt="What Silo Structure Looks Like in SEO" class="w-full h-auto object-contain rounded-xl" loading="lazy">
+                </div>
+            </div>
+
             <!-- Tech Stack Badges -->
             <div class="mb-12" data-aos="fade-up" data-aos-delay="200">
                 <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-4">

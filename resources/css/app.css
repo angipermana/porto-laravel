@@ -21,3 +21,31 @@
     }
 }
 
+/* Global Light Mode: keep all text black/dark instead of light or colorful */
+html.light .text-white,
+html.light [class*="text-slate-"],
+html.light [class*="text-teal-"],
+html.light [class*="text-amber-"],
+html.light [class*="text-emerald-"],
+html.light [class*="text-yellow-"],
+html.light [class*="text-rose-"],
+html.light [class*="text-red-"],
+html.light [class*="text-pink-"],
+html.light [class*="text-cyan-"],
+html.light [class*="text-purple-"],
+html.light [class*="text-indigo-"],
+html.light [class*="text-blue-"],
+html.light [class*="text-green-"],
+html.light [class*="text-orange-"] {
+    color: #0F172A !important;
+}
+
+/* Preserve white text on deep navy gradient metric boxes & primary buttons */
+html.light #portfolio a .px-6.pb-6 > div.rounded-xl span,
+html.light .bg-indigo-600,
+html.light .bg-indigo-600 span,
+html.light .bg-blue-600,
+html.light .bg-blue-600 span {
+    color: #FFFFFF !important;
+}
+

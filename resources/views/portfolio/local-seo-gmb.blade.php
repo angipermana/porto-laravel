@@ -307,6 +307,28 @@
                 </div>
             </div>
 
+            <!-- Case Evidence Screenshots -->
+            <div class="bg-slate-900 border border-slate-800 p-8 sm:p-10 rounded-3xl mb-12" data-aos="fade-up" data-aos-delay="190">
+                <div class="mb-8">
+                    <h3 class="text-xl font-bold text-white mb-3">
+                        <span x-show="lang === 'en'">Case Evidence: Live GeoGrid Audit &amp; GBP Performance</span>
+                        <span x-show="lang === 'id'" x-cloak>Bukti Kasus: Live GeoGrid Audit &amp; Performa Profil Bisnis Google</span>
+                    </h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        <span x-show="lang === 'en'">Local ranking distribution across Bandung for "travel umroh bandung" and Google Business Profile interaction growth (+35.0%).</span>
+                        <span x-show="lang === 'id'" x-cloak>Sebaran peringkat lokal di wilayah Bandung untuk kata kunci "travel umroh bandung" serta grafik pertumbuhan interaksi Profil Bisnis Google (+35,0%).</span>
+                    </p>
+                </div>
+                <div class="grid gap-8">
+                    <div class="overflow-hidden rounded-2xl border border-slate-800 bg-slate-950 p-3">
+                        <img src="{{ asset('images/local-seo-geogrid.jpg') }}" alt="Live GeoGrid Audit Local SEO Bandung" class="w-full h-auto object-cover rounded-xl" loading="lazy">
+                    </div>
+                    <div class="overflow-hidden rounded-2xl border border-slate-800 bg-slate-950 p-3">
+                        <img src="{{ asset('images/local-seo-gbp-insights.jpg') }}" alt="Grafik Interaksi Profil Bisnis Google" class="w-full h-auto object-cover rounded-xl" loading="lazy">
+                    </div>
+                </div>
+            </div>
+
             <!-- Tech Stack & Tools Badges -->
             <div class="mb-12" data-aos="fade-up" data-aos-delay="200">
                 <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-4">

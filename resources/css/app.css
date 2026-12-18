@@ -36,7 +36,8 @@ html.light [class*="text-purple-"],
 html.light [class*="text-indigo-"],
 html.light [class*="text-blue-"],
 html.light [class*="text-green-"],
-html.light [class*="text-orange-"] {
+html.light [class*="text-orange-"],
+html.light [class*="text-sky-"] {
     color: #0F172A !important;
 }
 

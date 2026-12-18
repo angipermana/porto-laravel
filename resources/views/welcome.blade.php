@@ -426,27 +426,27 @@
             </div>
 
             <!-- Verified Credentials -->
-            <div class="mt-12 pt-10 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-center gap-4" data-aos="fade-up">
+            <div class="mt-12 flex flex-col sm:flex-row items-center justify-center gap-6" data-aos="fade-up">
                 <a href="https://www.google.com/partners/agency?id=8049331930" target="_blank" rel="noopener noreferrer"
-                   class="w-full sm:w-auto flex items-center gap-4 bg-slate-900 hover:bg-slate-800/80 border border-slate-800 hover:border-blue-500/50 px-6 py-4 rounded-2xl transition group">
-                    <div class="w-11 h-11 rounded-xl bg-blue-500/10 flex items-center justify-center shrink-0">
-                        <svg class="w-6 h-6 text-blue-400" viewBox="0 0 24 24" fill="currentColor"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z"/></svg>
+                   class="w-full sm:w-auto flex items-center gap-5 bg-slate-900 hover:bg-slate-800/80 border border-slate-800 hover:border-blue-500/50 p-5 rounded-2xl transition group">
+                    <div class="w-24 h-24 rounded-xl bg-white p-2 flex items-center justify-center shrink-0 overflow-hidden">
+                        <img src="{{ asset('images/google-partner-badge.png') }}" alt="Google Partner" class="w-full h-full object-contain">
                     </div>
                     <div class="text-left">
                         <span class="text-xs font-semibold uppercase tracking-wider text-blue-400 block">Verified Agency</span>
-                        <span class="text-sm font-bold text-white group-hover:text-blue-300 transition">Google Partner</span>
+                        <span class="text-base font-bold text-white group-hover:text-blue-300 transition">Google Partner</span>
                     </div>
                     <svg class="w-4 h-4 text-slate-500 group-hover:text-blue-400 ml-2 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                 </a>
 
                 <a href="https://skillshop.credential.net/99eb50bb-f061-455b-ab36-7822890b3356#acc.MvV9ZPqy" target="_blank" rel="noopener noreferrer"
-                   class="w-full sm:w-auto flex items-center gap-4 bg-slate-900 hover:bg-slate-800/80 border border-slate-800 hover:border-emerald-500/50 px-6 py-4 rounded-2xl transition group">
-                    <div class="w-11 h-11 rounded-xl bg-emerald-500/10 flex items-center justify-center shrink-0">
-                        <svg class="w-6 h-6 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                   class="w-full sm:w-auto flex items-center gap-5 bg-slate-900 hover:bg-slate-800/80 border border-slate-800 hover:border-emerald-500/50 p-5 rounded-2xl transition group">
+                    <div class="w-24 h-24 rounded-xl bg-white p-2 flex items-center justify-center shrink-0 overflow-hidden">
+                        <img src="{{ asset('images/google-ads-certificate.png') }}" alt="Google Ads Search Certified" class="w-full h-full object-contain">
                     </div>
                     <div class="text-left">
                         <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400 block">Google Skillshop</span>
-                        <span class="text-sm font-bold text-white group-hover:text-emerald-300 transition">Google Ads Certified</span>
+                        <span class="text-base font-bold text-white group-hover:text-emerald-300 transition">Google Ads Certified</span>
                     </div>
                     <svg class="w-4 h-4 text-slate-500 group-hover:text-emerald-400 ml-2 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                 </a>

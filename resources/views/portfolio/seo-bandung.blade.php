@@ -337,6 +337,23 @@
                 </div>
             </div>
 
+            <!-- Case Evidence: Technical SEO & Indexing Recovery -->
+            <div class="bg-slate-900 border border-slate-800 p-8 sm:p-10 rounded-3xl mb-12" data-aos="fade-up" data-aos-delay="190">
+                <div class="mb-8">
+                    <h3 class="text-xl font-bold text-white mb-3">
+                        <span x-show="lang === 'en'">SEO Solution: Technical Fixes &amp; Google Indexing Recovery</span>
+                        <span x-show="lang === 'id'" x-cloak>Solusi SEO: Perbaikan Teknis &amp; Pemulihan Indeks Google</span>
+                    </h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        <span x-show="lang === 'en'">Previously, the website struggled to get indexed by Google. After resolving technical web issues (crawlability, sitemap, and internal structure), indexed pages surged to 614 pages.</span>
+                        <span x-show="lang === 'id'" x-cloak>Awalnya website sulit terindeks oleh Google. Setelah dilakukan perbaikan masalah teknis web (crawlability, sitemap, dan struktur internal), halaman yang terindeks melonjak hingga 614 halaman.</span>
+                    </p>
+                </div>
+                <div class="overflow-hidden rounded-2xl border border-slate-800 bg-white p-3">
+                    <img src="{{ asset('images/seo-indexing-recovery.jpg') }}" alt="Solusi SEO Perbaikan Teknis dan Peningkatan Indeks Google Search Console" class="w-full h-auto object-contain rounded-xl" loading="lazy">
+                </div>
+            </div>
+
             <!-- Tech Stack & SEO Tools Used Section -->
             <div class="mb-12" data-aos="fade-up" data-aos-delay="200">
                 <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-4">
